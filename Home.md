@@ -1,2 +1,1 @@
-![](https://www.coursera.org/account/accomplishments/specialization/certificate/MAJ42CNETVDG)
-
+# ![](https://coursera.org/verify/professional-cert/MAJ42CNETVDG)
